@@ -48,7 +48,7 @@
           <li><strong>Sign-up verification:</strong> Supabase Auth uses your email address and a verification code to confirm your account. Verification email is sent through Gmail SMTP.</li>
           <li><strong>Captcha:</strong> hCaptcha handles the sign-up and sign-in challenge. Its challenge response is passed to Supabase Auth for verification.</li>
           <li><strong>Service and error information:</strong> requests and errors may produce technical information in Supabase's service logs or on your device. Mindmate's code does not establish how long provider logs are kept.</li>
-          <li><strong>App updates:</strong> Expo handles app update checks and delivery. Provider-side update data and retention are not specified by the app.</li>
+          <li><strong>App updates:</strong> Expo handles app update checks and delivery. Update requests send a random per-installation ID, your IP address, platform and update/build identifiers, and, if an update fails to launch, failed update IDs or launch error text. Expo stores the random install ID and IP address with update request records and stores failed update IDs. Launch error text is kept only in temporary raw request logs for up to three days.</li>
         </ul>
       </section>
 
@@ -68,14 +68,14 @@
           <li><strong>Groq:</strong> AI replies from chat completions.</li>
           <li><strong>hCaptcha:</strong> account-access challenges.</li>
           <li><strong>Gmail:</strong> delivery of account verification emails through Gmail SMTP.</li>
-          <li><strong>Expo:</strong> app updates and the app's local-notification feature.</li>
+          <li><strong>Expo:</strong> app updates and the app's local-notification feature. The update service receives update-request telemetry described below.</li>
         </ul>
         <p>Service providers process your information outside your country. The Supabase database is hosted in Northeast Asia (Tokyo). Other processing locations are not established by the app's code.</p>
       </section>
 
       <section>
         <h2>How long information is kept</h2>
-        <p>Mindmate does not set an automatic expiry for saved chats, tasks, memories, or per-account usage counts. They remain associated with your account until you delete them or delete your account. The app does not establish a retention period for Supabase backups or logs, hCaptcha records, Gmail delivery logs or mailboxes, or Expo records. Groq does not retain message content under the enabled Inference API ZDR setting; it keeps usage metadata without message content.</p>
+        <p>Mindmate does not set an automatic expiry for saved chats, tasks, memories, or per-account usage counts. They remain associated with your account until you delete them or delete your account. The app does not establish a retention period for Supabase backups or logs, hCaptcha records, Gmail delivery logs or mailboxes, or most Expo update records. Expo keeps the random install ID and IP address with update request records and failed update IDs for update delivery and measurement; it keeps launch error text only in raw request logs for three days. Groq does not retain message content under the enabled Inference API ZDR setting; it keeps usage metadata without message content.</p>
       </section>
 
       <section>
@@ -87,7 +87,7 @@
       <section>
         <h2>Access, correction, and deletion</h2>
         <p>You can view your chat history, tasks, and memories in Mindmate. You can edit or remove tasks and memories in the app. To ask for help accessing or correcting account information, contact us at <a href="mailto:mindmate.sender@gmail.com">mindmate.sender@gmail.com</a>.</p>
-        <p>To delete your account, use the app's Settings and type <strong>DELETE</strong>, or follow the email instructions on our <a href="delete-account.html">account deletion page</a>. Account deletion removes the account and its linked saved data from Mindmate's database. Information in provider logs or already-delivered emails may remain under those providers' retention practices.</p>
+        <p>To delete your account, use the app's Settings and type <strong>DELETE</strong>, or follow the email instructions on our <a href="delete-account.html">account deletion page</a>. Account deletion removes the account and its linked saved data from Mindmate's database. It does not delete Expo update request records, the random installation ID, IP address, update IDs, or already-generated Expo raw logs. Expo launch error text in raw request logs is deleted after three days. Information in other provider logs or already-delivered emails may also remain under those providers' retention practices.</p>
       </section>
 
       <section>
