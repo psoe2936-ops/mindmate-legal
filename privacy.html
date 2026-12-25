@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>Privacy Policy | Mindmate</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.65;
+        color: #233044;
+        background: #f5f7fb;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; padding: 1.25rem; }
+      main {
+        max-width: 46rem;
+        margin: 0 auto;
+        padding: clamp(1.25rem, 5vw, 2.5rem);
+        background: #fff;
+        border-radius: 1rem;
+      }
+      h1, h2 { line-height: 1.25; color: #18263b; }
+      h1 { font-size: clamp(1.8rem, 7vw, 2.5rem); }
+      h2 { margin-top: 2rem; font-size: 1.25rem; }
+      a { color: #2457a7; overflow-wrap: anywhere; }
+      li { margin: 0.4rem 0; }
+      .updated { color: #526176; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Mindmate Privacy Policy</h1>
+        <p class="updated">Effective date: December 24, 2026</p>
+        <p>Mindmate is provided by Mindmate Team. This policy explains what information the Mindmate app uses and how it is handled.</p>
+      </header>
+
+      <section>
+        <h2>Information we use and why</h2>
+        <ul>
+          <li><strong>Account information:</strong> your email address and password are sent to Supabase Auth so you can create and use an account. The app does not save your password on the phone. Supabase assigns an account ID and maintains your sign-in session.</li>
+          <li><strong>Chats:</strong> your messages and Mindmate's replies are saved to your account so you can use chat history and receive replies.</li>
+          <li><strong>Tasks and memories:</strong> task details (such as title, notes, status, and due time) and memories you choose to save are stored for the app's task and memory features.</li>
+          <li><strong>Usage counts:</strong> Mindmate records per-account daily message counts and an overall daily AI usage total to operate its usage limits.</li>
+          <li><strong>Sign-up verification:</strong> Supabase Auth uses your email address and a verification code to confirm your account. Verification email is sent through Gmail SMTP.</li>
+          <li><strong>Captcha:</strong> hCaptcha handles the sign-up and sign-in challenge. Its challenge response is passed to Supabase Auth for verification.</li>
+          <li><strong>Service and error information:</strong> requests and errors may produce technical information in Supabase's service logs or on your device. Mindmate's code does not establish how long provider logs are kept.</li>
+          <li><strong>App updates:</strong> Expo handles app update checks and delivery. Provider-side update data and retention are not specified by the app.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>What is sent to Groq</h2>
+        <p>When you ask Mindmate for an AI reply, the app sends your request to Mindmate's server. The server sends Groq the system instructions, the selected model, and up to the 10 most recent saved user and assistant messages for that conversation. Groq processes those messages to create a reply. The request payload does not include your account ID or conversation ID. Mindmate uses Groq chat completions only.</p>
+        <p>Groq Zero Data Retention for Inference APIs is enabled (checked in the Groq console on December 24, 2026). Groq does not retain message content for these requests. Groq keeps usage metadata without message content. Global Zero Data Retention is off. This setting does not mean that other service providers' logs or emails are deleted.</p>
+        <p>AI task or memory suggestions are not saved as tasks or memories unless you choose to save them in the app.</p>
+      </section>
+
+      <section>
+        <h2>Service providers and where information is processed</h2>
+        <p>Mindmate uses the following providers to operate its features:</p>
+        <ul>
+          <li><strong>Supabase:</strong> account sign-in, database, and app server functions.</li>
+          <li><strong>Groq:</strong> AI replies from chat completions.</li>
+          <li><strong>hCaptcha:</strong> account-access challenges.</li>
+          <li><strong>Gmail:</strong> delivery of account verification emails through Gmail SMTP.</li>
+          <li><strong>Expo:</strong> app updates and the app's local-notification feature.</li>
+        </ul>
+        <p>Service providers process your information outside your country. The Supabase database is hosted in Northeast Asia (Tokyo). Other processing locations are not established by the app's code.</p>
+      </section>
+
+      <section>
+        <h2>How long information is kept</h2>
+        <p>Mindmate does not set an automatic expiry for saved chats, tasks, memories, or per-account usage counts. They remain associated with your account until you delete them or delete your account. The app does not establish a retention period for Supabase backups or logs, hCaptcha records, Gmail delivery logs or mailboxes, or Expo records. Groq does not retain message content under the enabled Inference API ZDR setting; it keeps usage metadata without message content.</p>
+      </section>
+
+      <section>
+        <h2>Information on your phone and reminders</h2>
+        <p>The app stores your Supabase sign-in session on your phone using AsyncStorage. Chat, task, and memory data loaded for use in the app can be held temporarily in the app's memory while you use it; the app's code does not save those records as an offline database on the phone.</p>
+        <p>Task reminders are scheduled locally through Expo Notifications and your phone's operating system, not through Mindmate's server. A scheduled reminder can include a task ID, title, and due time. It remains scheduled until it is delivered, canceled, or removed by the operating system. Mindmate asks the phone to cancel scheduled reminders when you delete your account, but the app cannot guarantee the phone's cleanup or backup behavior.</p>
+      </section>
+
+      <section>
+        <h2>Access, correction, and deletion</h2>
+        <p>You can view your chat history, tasks, and memories in Mindmate. You can edit or remove tasks and memories in the app. To ask for help accessing or correcting account information, contact us at <a href="mailto:mindmate.sender@gmail.com">mindmate.sender@gmail.com</a>.</p>
+        <p>To delete your account, use the app's Settings and type <strong>DELETE</strong>, or follow the email instructions on our <a href="delete-account.html">account deletion page</a>. Account deletion removes the account and its linked saved data from Mindmate's database. Information in provider logs or already-delivered emails may remain under those providers' retention practices.</p>
+      </section>
+
+      <section>
+        <h2>Children under 13</h2>
+        <p>Mindmate is not for children under 13. We do not intend to collect information from children under 13.</p>
+      </section>
+
+      <section>
+        <h2>Changes to this policy</h2>
+        <p>We may update this policy as Mindmate changes. We will update the effective date at the top of this page when we make a change.</p>
+      </section>
+
+      <footer>
+        <h2>Contact</h2>
+        <p>Mindmate Team<br>
+          <a href="mailto:mindmate.sender@gmail.com">mindmate.sender@gmail.com</a>
+        </p>
+        <p><a href="delete-account.html">Read how to delete your account</a></p>
+      </footer>
+    </main>
+  </body>
+</html>

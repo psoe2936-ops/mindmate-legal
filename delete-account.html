@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>Delete Your Account | Mindmate</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.65;
+        color: #233044;
+        background: #f5f7fb;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; padding: 1.25rem; }
+      main {
+        max-width: 46rem;
+        margin: 0 auto;
+        padding: clamp(1.25rem, 5vw, 2.5rem);
+        background: #fff;
+        border-radius: 1rem;
+      }
+      h1, h2 { line-height: 1.25; color: #18263b; }
+      h1 { font-size: clamp(1.8rem, 7vw, 2.5rem); }
+      h2 { margin-top: 2rem; font-size: 1.25rem; }
+      a { color: #2457a7; overflow-wrap: anywhere; }
+      li { margin: 0.4rem 0; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Delete your Mindmate account</h1>
+        <p>You can delete your account in the app. If you cannot use the app, you can email us instead.</p>
+      </header>
+
+      <section>
+        <h2>Delete in the app</h2>
+        <ol>
+          <li>Open Mindmate's <strong>Home</strong> screen.</li>
+          <li>Open <strong>Settings</strong>.</li>
+          <li>Under <strong>Delete account</strong>, type <strong>DELETE</strong>.</li>
+          <li>Tap <strong>Delete account</strong> to confirm.</li>
+        </ol>
+        <p>The app submits the deletion request for your signed-in account. On success, it clears the app's query data and signs you out. It also asks your phone to cancel scheduled local reminders.</p>
+      </section>
+
+      <section>
+        <h2>Request deletion by email</h2>
+        <p>If you cannot use the app, email <a href="mailto:mindmate.sender@gmail.com">mindmate.sender@gmail.com</a> from the email address linked to your Mindmate account. Ask us to delete your account. We will handle the request within 30 days.</p>
+      </section>
+
+      <section>
+        <h2>What is deleted</h2>
+        <p>Deleting your account removes the Supabase Auth account and its linked Mindmate database records, including saved chats and messages, tasks, memories, and per-account daily usage counts. Your local app session is signed out and the app's in-memory query data is cleared when the in-app deletion completes.</p>
+      </section>
+
+      <section>
+        <h2>What may remain</h2>
+        <p>Account deletion does not guarantee removal of information already present in provider service logs, backups, or emails. In particular, already-delivered verification emails may remain in mailboxes, and Supabase or other providers may retain logs under their own retention practices. The overall daily AI usage total is not account-linked and is not removed with an individual account.</p>
+        <p>Mindmate asks your phone to cancel scheduled reminders, but it cannot guarantee how the operating system handles notifications or device backups.</p>
+      </section>
+
+      <footer>
+        <p>Mindmate Team · <a href="mailto:mindmate.sender@gmail.com">mindmate.sender@gmail.com</a></p>
+        <p><a href="privacy.html">Read the Mindmate Privacy Policy</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
