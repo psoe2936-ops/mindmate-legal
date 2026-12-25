@@ -34,7 +34,7 @@
     <main>
       <header>
         <h1>Mindmate Privacy Policy</h1>
-        <p class="updated">Effective date: December 24, 2026</p>
+        <p class="updated">Effective date: December 25, 2026</p>
         <p>Mindmate is provided by Mindmate Team. This policy explains what information the Mindmate app uses and how it is handled.</p>
       </header>
 
@@ -54,7 +54,8 @@
 
       <section>
         <h2>What is sent to Groq</h2>
-        <p>When you ask Mindmate for an AI reply, the app sends your request to Mindmate's server. The server sends Groq the system instructions, the selected model, and up to the 10 most recent saved user and assistant messages for that conversation. Groq processes those messages to create a reply. The request payload does not include your account ID or conversation ID. Mindmate uses Groq chat completions only.</p>
+        <p>Before you can send or retry an AI message, Mindmate asks you to agree to this processing. If you agree and ask for an AI reply, the app sends your message to Mindmate's server. The server sends Groq, a third-party AI provider, the system instructions, the selected model, up to the 10 most recent saved user and assistant messages for that conversation, and the current date and time. Groq processes them to create a reply. Anything personal you type in those messages is included. The request payload does not include your account ID or conversation ID. Mindmate uses Groq chat completions only.</p>
+        <p>Mindmate does not send an AI message to the AI chat service unless you have agreed. Your consent timestamp and consent version are saved in your Supabase Auth user metadata. You can withdraw consent at any time in Settings. After withdrawal, AI messages and retries are blocked until you agree again. Withdrawing consent does not delete chat history already saved to your account, and it cannot undo processing that happened before withdrawal.</p>
         <p>Groq Zero Data Retention for Inference APIs is enabled (checked in the Groq console on December 24, 2026). Groq does not retain message content for these requests. Groq keeps usage metadata without message content. Global Zero Data Retention is off. This setting does not mean that other service providers' logs or emails are deleted.</p>
         <p>AI task or memory suggestions are not saved as tasks or memories unless you choose to save them in the app.</p>
       </section>
